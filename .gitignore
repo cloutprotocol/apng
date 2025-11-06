@@ -7,3 +7,5 @@ frames/
 output/
 *.log
 .DS_Store
+/import
+/export
