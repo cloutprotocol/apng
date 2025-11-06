@@ -1,0 +1,20 @@
+{
+  "name": "nft-apng-cli",
+  "version": "1.0.0",
+  "description": "CLI tool to convert PNG sequences to APNG/WebM with alpha for NFTs",
+  "main": "index.js",
+  "bin": {
+    "nft-apng": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["apng", "webm", "nft", "png-sequence", "alpha", "transparency"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^11.1.0",
+    "chalk": "^4.1.2",
+    "ora": "^5.4.1"
+  }
+}

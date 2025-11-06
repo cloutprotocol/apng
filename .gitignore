@@ -1,0 +1,9 @@
+node_modules/
+*.apng
+*.webm
+*.png
+test/
+frames/
+output/
+*.log
+.DS_Store
